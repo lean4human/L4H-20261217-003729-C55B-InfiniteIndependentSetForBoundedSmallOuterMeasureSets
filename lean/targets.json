@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003729-C55B-InfiniteIndependentSetForBoundedSmallOuterMeasureSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0549d1d666959b89ecf8bdd058f5ec37fc5fcfb341d9d197aa71d26d1207504e",
+      "source": {
+        "revision": "8bfd55395aa8b4a4dcf82fb41f9ab8955c537df0",
+        "path": "README.md",
+        "sha256": "a4ae8819cb13a6ec629efb16f23774a2acab91145742909ac5c8984a64c91834",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1961), p. 243, Problem II.9, first paragraph, the sentence on the existence of an infinite independent set.",
+        "prior_credit": "Erdős and Hajnal proved the existence of arbitrarily large finite independent sets. Hechler gave a counterexample under the continuum hypothesis. Lee proved an affirmative result under a full countably additive extension of Lebesgue measure and obtained a relative consistency result from a measurable cardinal. Glazer and collaborators established independence relative to the consistency of ZFC alone via random-real forcing and the continuum-hypothesis counterexample."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must there exist an infinite set $X\\subseteq\\mathbb{R}$ such that for every pair of distinct points $x,y\\in X$, both $x\\notin A_y$ and $y\\notin A_x$?",
+          "title": "Infinite independent sets for bounded sets of small outer measure",
+          "value": "The formulation fixes the boundedness and outer-measure hypotheses and makes both exclusions for each pair explicit. It gives a precise statement for comparing the finite theorem, the counterexample under the continuum hypothesis, and affirmative results in other models."
+        },
+        "zh": {
+          "statement": "是否一定存在无限集 $X\\subseteq\\mathbb{R}$，使得对 $X$ 中任意两个不同的点 $x,y$，同时有 $x\\notin A_y$ 和 $y\\notin A_x$？",
+          "title": "小外测度有界集合族中的无限独立集",
+          "value": "形式化固定了有界性与外测度条件，并明确写出每对不同点的双向排除。它为比较任意有限大小的独立集定理、连续统假设下的反例以及其他模型中的肯定结论提供同一个命题。"
+        }
+      }
+    }
+  }
 }
